@@ -35,10 +35,10 @@
   <img src="https://streak-stats.demolab.com/?user=kartikkandpal08&theme=merko&hide_border=true&cache_seconds=86400" alt="kartikkandpal08's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=kartikkandpal08&theme=merko&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kartik Kandpal's GitHub Trophies" />
+  <img src="https://trophy.ryglcloud.net/?username=kartikkandpal08&theme=merko&no-frame=true&margin-w=4&cache_seconds=86400" alt="Kartik Kandpal's GitHub Trophies" />
 </p>
 <p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=kartikkandpal08&theme=merko&radius=10" alt="kartikkandpal08's Activity Graph" />
+  <img height="280em" src="https://github-readme-activity-graph.cyclic.app/graph?username=kartikkandpal08&theme=merko&hide_border=true" alt="kartikkandpal08's Activity Graph" />
 </p>
 <div align="center">
   <img src="profile-3d-city.svg" alt="3D City" width="100%" />
@@ -51,14 +51,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
-
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
-
 </p>
 
 <p align="center">
