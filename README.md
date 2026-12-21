@@ -35,10 +35,7 @@
   <img src="https://streak-stats.demolab.com/?user=kartikkandpal08&theme=merko&hide_border=true&cache_seconds=86400" alt="kartikkandpal08's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=kartikkandpal08&theme=merko&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kartik Kandpal's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=kartikkandpal08&theme=merko&radius=10" alt="kartikkandpal08's Activity Graph" />
+  <img src="https://trophy.ryglcloud.net/?username=kartikkandpal08&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kartik Kandpal's GitHub Trophies" />
 </p>
 <div align="center">
   <img src="profile-3d-city.svg" alt="3D City" width="100%" />
