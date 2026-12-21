@@ -1,112 +1,92 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Kartik%20Kandpal&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=BTECH%20STUDENT%3AAI%2FML&descSize=18&descAlignY=55&textBg=false"/>
 
-# Hi 👋, I'm Kartik Kandpal
-### Learning by building, breaking things, and fixing them again.
-
-<!-- Profile Views & Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kartikkandpal08&label=Profile%20views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/kartikkandpal08?label=Followers&style=for-the-badge&color=bb9af7" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/kartikkandpal08?label=Total%20Stars&style=for-the-badge&color=e0af68" alt="Total Stars" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=The%20best%20error%20message%20is%20the%20one%20that%20never%20shows%20up." alt="Typing introduction" />
 </p>
 
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=kartikkandpal08">
+    <img src="https://komarev.com/ghpvc/?username=kartikkandpal08&label=Profile%20views&color=00FFFF&style=flat-square" alt="kartikkandpal08's profile views" />
+  </a>
+</p>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 🎓 B.Tech CSE (AI & ML)
+- 🌱 Currently learning C, C++, Python, HTML, CSS, and Java
+- 📫 How to reach me: kartikkandpal08shinigamiyt@gmail.com
+- ⚡ Fun fact: Runs on caffeine, curiosity, and way too many open browser tabs.
+
+
+## 🧠 My Focus Areas
+- Artificial Intelligence
+- Machine Learning
+- Python Development
+- C Programming
+- Problem Solving
+
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/kartikkandpal08">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=kartikkandpal08&cache_seconds=7200&layout=compact&theme=merko&border_radius=10" alt="kartikkandpal08's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=kartikkandpal08&theme=merko&hide_border=true&cache_seconds=86400" alt="kartikkandpal08's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=kartikkandpal08&theme=merko&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kartik Kandpal's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=kartikkandpal08&theme=merko&radius=10" alt="kartikkandpal08's Activity Graph" />
+</p>
+<div align="center">
+  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
 </div>
 
----
 
-### 🚀 About Me
-- 🎓 First-year **B.Tech CSE (AI & ML)** student at Graphic Era Hill University, Bhimtal
-- 🌱 Currently learning **C, C++, Python, HTML, CSS, and Java**
-- 📫 How to reach me: **kartikkandpal08shinigamiyt@gmail.com**
-- ⚡ Fun fact: **Runs on caffeine, curiosity, and way too many open browser tabs.**
+## 🛠️ Languages & Tools
 
----
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
 
-### 🤝 Connect with Me
-<p align="left">
-  <a href="https://linkedin.com/in/kartik-kandpal" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
+
+</p>
+
+<p align="center">
+  <a href="https://github.com/kartikkandpal08">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kartikkandpal08&langs_count=8&layout=compact&theme=merko&border_radius=10" alt="Top Languages" />
   </a>
-  <a href="https://instagram.com/sanatani_kartik008" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+</p>
+
+![Top language](https://stats.pphat.top/languages?username=kartikkandpal08)
+<br/>
+
+## 🔗 Connect with Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/kartik-kandpal-10b552429/">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
+  </a>&nbsp;&nbsp;
   <a href="mailto:kartikkandpal08shinigamiyt@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
+  </a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/sanatani_kartik008">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
   </a>
-</p>
-
----
-
-### 🛠️ Languages & Tools
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="42" height="42"/>
-  </a>
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="42" height="42"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="42" height="42"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="42" height="42"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="42" height="42"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="42" height="42"/>
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="42" height="42"/>
-  </a>
-</p>
-
----
-
-### 📂 Featured Projects
-*(Replace the repo names below with your actual repository names once pushed)*
-
-<p align="center">
-  <a href="https://github.com/kartikkandpal08/YOUR-REPO-NAME-1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kartikkandpal08&repo=YOUR-REPO-NAME-1&theme=tokyonight&hide_border=true" alt="Featured Project 1" />
-  </a>
-  <a href="https://github.com/kartikkandpal08/YOUR-REPO-NAME-2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kartikkandpal08&repo=YOUR-REPO-NAME-2&theme=tokyonight&hide_border=true" alt="Featured Project 2" />
-  </a>
-</p>
-
----
-
-### 🏆 GitHub Trophies
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=kartikkandpal08&theme=tokyonight&no-frame=true&no-bg=false&margin-w=6&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
-
----
-
-### 📊 GitHub Stats & Streak
-*(Includes Total Repos, Stars Earned, Commits, and PRs)*
-
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=kartikkandpal08&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartikkandpal08&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kartikkandpal08&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
 </p>
 
----
-
-### 📈 Contribution Activity Graph
-<p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kartikkandpal08&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-  </a>
-</p>
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
+</div>
